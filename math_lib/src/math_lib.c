@@ -1,0 +1,6 @@
+#include "math_lib.h"
+
+double sin(double x) {
+    return 0.0;
+}
+
