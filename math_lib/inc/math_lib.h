@@ -3,8 +3,6 @@
 
 double sin(double x);
 double cos(double x);
-int abs(int x);
-double sqrt(double x);
 
 #endif
 
